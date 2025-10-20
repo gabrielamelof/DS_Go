@@ -1,7 +1,7 @@
-import missao from '../assets/missao_tratado.png';
-import mapa from '../assets/mapa_tratado.png';
-import bau from '../assets/bau_tratado.png';
-import camera from '../assets/camera_tratado.png';
+import missao from '../assets/dsgo_icones/missoes.png';
+import mapa from '../assets/dsgo_icones/geolocalizacao.png';
+import bau from '../assets/dsgo_icones/inventario.png';
+import camera from '../assets/dsgo_icones/camera.png';
 import { Link } from 'react-router-dom'
 export function Menu() {
     return (
