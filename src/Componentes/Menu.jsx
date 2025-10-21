@@ -5,39 +5,41 @@ import camera from '../assets/dsgo_icones/camera.png';
 import { Link } from 'react-router-dom'
 export function Menu() {
     return (
-        <div className='menu'>
+        <section className='menu'>
             <ul>
-                <Link to = 'missao'>
+                
                 <li>
-                    <figure>
-                        <img src={missao} alt="Missões" />
-                        <figcaption>Missões</figcaption>
-                    </figure>
+                    <Link to = 'missao'>
+                        <figure>
+                            <img src={missao} alt="Ícone de missões" />
+                            <figcaption>Missões</figcaption>
+                        </figure>
+                    </Link>
                 </li>
-                </Link>
+                
                 
                 <li>
                     <figure>
-                        <img src={bau} alt="Inventário" />
+                        <img src={bau} alt="Ícone de inventário" />
                         <figcaption>Inventário</figcaption>
                     </figure>
                     
                 </li>
                 <li>
                     <figure>
-                        <img src={mapa} alt="GeoLocalização" />
+                        <img src={mapa} alt="Ícone de geoLocalização" />
                         <figcaption>GeoLocalização</figcaption>
                     </figure>
                 </li>
                  <li>
                     
                     <figure>
-                        <img src={camera} alt="camera" />
+                        <img src={camera} alt="Ícone de câmera" />
                         <figcaption>Camera</figcaption>
                     </figure>
                     
                 </li>
             </ul>
-        </div>
+        </section>
     )
 }
